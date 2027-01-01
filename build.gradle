@@ -54,7 +54,7 @@ dependencies {
     api("com.google.guava:guava:33.7.2-jre")
 
     // Our libraries
-    api("org.openmicroscopy:formats-gpl:9.0.0")
+    api("org.openmicroscopy:formats-gpl:9.1.0-SNAPSHOT")
 
 }
 
